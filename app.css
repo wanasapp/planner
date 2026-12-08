@@ -181,8 +181,9 @@
 .sp-image { width: 100%; border-radius: 14px; border: 1px solid var(--line); }
 
 /* week board */
-.sp-board { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 12px; }
-.sp-col { flex: 0 0 108px; display: flex; flex-direction: column; gap: 6px; }
+.sp-board { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 12px; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+.sp-swipe { margin: 0 0 6px; font-size: 0.8rem; }
+.sp-col { flex: 0 0 90px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px; }
 .sp-col-head {
     background: #14213D; color: #F5F2EA; border-radius: 10px; padding: 6px 8px;
     display: flex; flex-direction: column; gap: 1px; text-align: center;
