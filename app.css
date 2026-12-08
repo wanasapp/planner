@@ -389,3 +389,5 @@ html{background:#EEF1F5}.sp-root:not(.sp-dark){background:#EEF1F5}.sp-card,.sp-g
 .sp-st-pill.is-on{color:var(--ink);border-color:var(--gold)}
 .sp-st-calbtn{align-self:flex-start}
 .sp-st-fold{display:flex;justify-content:space-between;width:100%;font:inherit;font-weight:800;font-size:1.1rem;color:var(--ink);background:none;border:0;padding:0;cursor:pointer}
+.sp-promo{background:#14213D;color:#F5F2EA;border:1.5px solid #14213D;font-weight:700;padding:7px 16px}
+.sp-dark .sp-promo,body:has(.sp-dark) .sp-promo{background:#24385F;border-color:#3B5280;color:#F5F2EA}
