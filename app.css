@@ -1,4 +1,4 @@
-/* منظّم المذاكرة v2 — page-level styles, sp- prefixed */
+/* مذاكرتي v2 — page-level styles, sp- prefixed */
 .sp-root { --ink: #14213D; --gold: #B08D57; --cream: #F5F2EA; --muted: #55617a; --card: #F5F2EA; --line: #d9d5c4; --track: #E4E0CF; --danger: #A33A2A; }
 .sp-root.sp-dark {
     --ink: #EDEAE0; --muted: #B8BCC9; --card: #1A2A44; --line: #33415E; --track: #2A3A58; --danger: #D9756A;
@@ -391,3 +391,6 @@ html{background:#EEF1F5}.sp-root:not(.sp-dark){background:#EEF1F5}.sp-card,.sp-g
 .sp-st-fold{display:flex;justify-content:space-between;width:100%;font:inherit;font-weight:800;font-size:1.1rem;color:var(--ink);background:none;border:0;padding:0;cursor:pointer}
 .sp-promo{background:#14213D;color:#F5F2EA;border:1.5px solid #14213D;font-weight:700;padding:7px 16px}
 .sp-dark .sp-promo,body:has(.sp-dark) .sp-promo{background:#24385F;border-color:#3B5280;color:#F5F2EA}
+
+.sp-brandwrap { display: flex; flex-direction: column; line-height: 1.25; }
+.sp-tag { font-size: .74rem; color: var(--muted); font-weight: 600; }
